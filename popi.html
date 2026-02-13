@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>First form</title>
+  </head>
+  <body>
+    <form action="./submit_page" method="get">
+      <h2>Заполни анкету</h2>
+      <p>
+        <label for="name">Name :</label>
+        <input type="text" name="name" id="name" required />
+      </p>
+      <p>
+        <label for="email">Email :</label>
+        <input type="email" name="email" id="email" required />
+      </p>
+       <p>
+        <label for="Password">Password :</label>
+        <input type="Password" name="" id="Password" required />
+      </p>
+          <p>
+        <label for="Age">Age :</label>
+        <input type="Age" name="Age" id="Age" required />
+      </p>
+      <p>
+        <button>Sign up</button>
+      </p>
+    </form>
+<form action="./payment_page" method="get">
+      <h2>Заказ пиццы</h2>
+      <fieldset>
+        <legend>Выбор пиццы:</legend>
+        <div>
+          <input
+            type="radio"
+            id="hotelChoice1"
+            name="Пеперони"
+            value="economy"
+            checked />
+          <label for="Пеперони"> (+$30)</label>
+
+          <input type="Пеперони" id="Пеперони" name="Маргарита" value="Маргарита" />
+          <label for="hotelChoice2">ылыылыар= (+$50)</label>
+
+          <input
+            type="radio"
+            id="hotelChoice3"
+            name="Сырная"
+            value="penthouse"
+            disabled />
+          <label for="hotelChoice3">Сырная (+$30)</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Choose classes to attend:</legend>
+        <div>
+          <input type="checkbox" id="сыр" name="сыр" />
+          <label for="сыр">сыр (+$3)</label>
+
+          <input type="checkbox" id="доп.корочка" name="доп.корочка" />
+          <label for="доп.корочка">доп.корочка (+$5)</label>
+
+          <input type="checkbox" id="мутант" name="мутант" />
+          <label for="мутант">мутант (+$5)</label>
+        </div>
+      </fieldset>
+      <p>
+        <label for="transport">How are you getting here:</label>
+        <select name="transport" id="transport">
+          <option value="">--Please choose an option--</option>
+          <option value="сыр">сыр</option>
+          <option value="сыр">сыр</option>
+          <option value="сыр">сыр</option>
+          <option value="сыр">сыр</option>
+          <option value="сыр">сыр</option>
+          <option value="сыр">сыр</option>
+        </select>
+      </p>
+      <p>
+        <label for="comments">дополнительные добавки + 1 евро:</label>
+        <textarea id="comments" name="comments" rows="5" cols="33"></textarea>
+      </p>
+      <p>
+        <button>Continue to payment</button>
+      </p>
+    </form>
+  </body>
+</html>
